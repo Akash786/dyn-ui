@@ -1,0 +1,1 @@
+export const FORM_CONFIG_URL = './app/config/form-config.json';
